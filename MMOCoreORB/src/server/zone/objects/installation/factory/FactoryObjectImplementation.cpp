@@ -704,7 +704,7 @@ void FactoryObjectImplementation::createNewObject() {
 
 	schematic->canManufactureItem(type, displayedName);
 
-	if (displayedName != "") {
+	if (!type.isEmpty() || !displayedName.isEmpty()) {
 		stopFactory(type, displayedName);
 		return;
 	}
